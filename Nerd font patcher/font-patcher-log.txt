@@ -1,0 +1,274 @@
+DEBUG: CartographCF-Bold.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-Bold.otf Options ['-c', 'Original/CartographCF-Bold.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-Bold.otf Naming mode 1
+DEBUG: CartographCF-Bold.otf Monospace check: Panose is invalid ([0, 0, 8, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-Bold.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-Bold.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-Bold.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-Bold.otf Center x-height/cell/capitals 495/820/670
+DEBUG: CartographCF-Bold.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-Bold.otf Weight approximations: OS2/PS/Name: 700/700/700 (from 700/'Bold'/'Bold')
+DEBUG: CartographCF-Bold.otf =====> Family (ID 1)      ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-Bold.otf =====> SubFamily (ID 2)   ok       ( 4 <=31): Bold
+DEBUG: CartographCF-Bold.otf =====> Fullname (ID 4)    ok       (27 <=63): CartographCF Nerd Font Bold
+DEBUG: CartographCF-Bold.otf =====> PSN (ID 6)         ok       (19 <=63): CartographCFNF-Bold
+DEBUG: CartographCF-Bold.otf Tweaking 1/1
+DEBUG: CartographCF-BoldItalic.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-BoldItalic.otf Options ['-c', 'Original/CartographCF-BoldItalic.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-BoldItalic.otf Naming mode 1
+DEBUG: CartographCF-BoldItalic.otf Monospace check: Panose is invalid ([0, 0, 8, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-BoldItalic.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-BoldItalic.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-BoldItalic.otf Font has negative right side bearing in extended glyphs
+DEBUG: CartographCF-BoldItalic.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-BoldItalic.otf Center x-height/cell/capitals 486/820/669
+DEBUG: CartographCF-BoldItalic.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-BoldItalic.otf Weight approximations: OS2/PS/Name: 700/700/700 (from 700/'Bold'/'Bold')
+DEBUG: CartographCF-BoldItalic.otf =====> Family (ID 1)      ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-BoldItalic.otf =====> SubFamily (ID 2)   ok       (11 <=31): Bold Italic
+DEBUG: CartographCF-BoldItalic.otf =====> Fullname (ID 4)    ok       (34 <=63): CartographCF Nerd Font Bold Italic
+DEBUG: CartographCF-BoldItalic.otf =====> PSN (ID 6)         ok       (25 <=63): CartographCFNF-BoldItalic
+DEBUG: CartographCF-BoldItalic.otf Tweaking 1/1
+DEBUG: CartographCF-DemiBold.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-DemiBold.otf Options ['-c', 'Original/CartographCF-DemiBold.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-DemiBold.otf Naming mode 1
+DEBUG: CartographCF-DemiBold.otf Monospace check: Panose is invalid ([0, 0, 7, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-DemiBold.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-DemiBold.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-DemiBold.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-DemiBold.otf Center x-height/cell/capitals 495/820/670
+DEBUG: CartographCF-DemiBold.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-DemiBold.otf Weight approximations: OS2/PS/Name: 600/600/600 (from 600/'Demi'/'DemiBold')
+DEBUG: CartographCF-DemiBold.otf =====> Family (ID 1)      ok       (31 <=31): CartographCF Nerd Font DemiBold
+DEBUG: CartographCF-DemiBold.otf =====> SubFamily (ID 2)   ok       ( 7 <=31): Regular
+DEBUG: CartographCF-DemiBold.otf =====> Fullname (ID 4)    ok       (31 <=63): CartographCF Nerd Font DemiBold
+DEBUG: CartographCF-DemiBold.otf =====> PSN (ID 6)         ok       (23 <=63): CartographCFNF-DemiBold
+DEBUG: CartographCF-DemiBold.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-DemiBold.otf =====> PrefStyles (ID 17) ok       ( 8 <=31): DemiBold
+DEBUG: CartographCF-DemiBold.otf Tweaking 1/1
+DEBUG: CartographCF-DemiBoldItalic.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-DemiBoldItalic.otf Options ['-c', 'Original/CartographCF-DemiBoldItalic.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-DemiBoldItalic.otf Naming mode 1
+DEBUG: CartographCF-DemiBoldItalic.otf Monospace check: Panose is invalid ([0, 0, 7, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-DemiBoldItalic.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-DemiBoldItalic.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-DemiBoldItalic.otf Font has negative right side bearing in extended glyphs
+DEBUG: CartographCF-DemiBoldItalic.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-DemiBoldItalic.otf Center x-height/cell/capitals 486/820/669
+DEBUG: CartographCF-DemiBoldItalic.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-DemiBoldItalic.otf Weight approximations: OS2/PS/Name: 600/600/600 (from 600/'Demi'/'DemiBold')
+DEBUG: CartographCF-DemiBoldItalic.otf =====> Family (ID 1)      ok       (31 <=31): CartographCF Nerd Font DemiBold
+DEBUG: CartographCF-DemiBoldItalic.otf =====> SubFamily (ID 2)   ok       ( 6 <=31): Italic
+DEBUG: CartographCF-DemiBoldItalic.otf =====> Fullname (ID 4)    ok       (38 <=63): CartographCF Nerd Font DemiBold Italic
+DEBUG: CartographCF-DemiBoldItalic.otf =====> PSN (ID 6)         ok       (29 <=63): CartographCFNF-DemiBoldItalic
+DEBUG: CartographCF-DemiBoldItalic.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-DemiBoldItalic.otf =====> PrefStyles (ID 17) ok       (15 <=31): DemiBold Italic
+DEBUG: CartographCF-DemiBoldItalic.otf Tweaking 1/1
+DEBUG: CartographCF-ExtraBold.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-ExtraBold.otf Options ['-c', 'Original/CartographCF-ExtraBold.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-ExtraBold.otf Naming mode 1
+DEBUG: CartographCF-ExtraBold.otf Monospace check: Panose is invalid ([0, 0, 9, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-ExtraBold.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-ExtraBold.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-ExtraBold.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-ExtraBold.otf Center x-height/cell/capitals 495/820/670
+DEBUG: CartographCF-ExtraBold.otf 32/160 box drawing glyphs will be replaced
+WARNING: CartographCF-ExtraBold.otf Possible problem with the weight metadata detected, check with --debug
+DEBUG: CartographCF-ExtraBold.otf Weight approximations: OS2/PS/Name: 800/900/800 (from 800/'Heavy'/'ExtraBold')
+ERROR: CartographCF-ExtraBold.otf ====-< Family (ID 1)      too long (32 > 31): CartographCF Nerd Font ExtraBold
+DEBUG: CartographCF-ExtraBold.otf =====> SubFamily (ID 2)   ok       ( 7 <=31): Regular
+DEBUG: CartographCF-ExtraBold.otf =====> Fullname (ID 4)    ok       (32 <=63): CartographCF Nerd Font ExtraBold
+DEBUG: CartographCF-ExtraBold.otf =====> PSN (ID 6)         ok       (24 <=63): CartographCFNF-ExtraBold
+DEBUG: CartographCF-ExtraBold.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-ExtraBold.otf =====> PrefStyles (ID 17) ok       ( 9 <=31): ExtraBold
+DEBUG: CartographCF-ExtraBold.otf Tweaking 1/1
+DEBUG: CartographCF-ExtraBoldItalic.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-ExtraBoldItalic.otf Options ['-c', 'Original/CartographCF-ExtraBoldItalic.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-ExtraBoldItalic.otf Naming mode 1
+DEBUG: CartographCF-ExtraBoldItalic.otf Monospace check: Panose is invalid ([0, 0, 9, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-ExtraBoldItalic.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-ExtraBoldItalic.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-ExtraBoldItalic.otf Font has negative right side bearing in extended glyphs
+DEBUG: CartographCF-ExtraBoldItalic.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-ExtraBoldItalic.otf Center x-height/cell/capitals 487/820/669
+DEBUG: CartographCF-ExtraBoldItalic.otf 32/160 box drawing glyphs will be replaced
+WARNING: CartographCF-ExtraBoldItalic.otf Possible problem with the weight metadata detected, check with --debug
+DEBUG: CartographCF-ExtraBoldItalic.otf Weight approximations: OS2/PS/Name: 800/900/800 (from 800/'Heavy'/'ExtraBold')
+ERROR: CartographCF-ExtraBoldItalic.otf ====-< Family (ID 1)      too long (32 > 31): CartographCF Nerd Font ExtraBold
+DEBUG: CartographCF-ExtraBoldItalic.otf =====> SubFamily (ID 2)   ok       ( 6 <=31): Italic
+DEBUG: CartographCF-ExtraBoldItalic.otf =====> Fullname (ID 4)    ok       (39 <=63): CartographCF Nerd Font ExtraBold Italic
+DEBUG: CartographCF-ExtraBoldItalic.otf =====> PSN (ID 6)         ok       (30 <=63): CartographCFNF-ExtraBoldItalic
+DEBUG: CartographCF-ExtraBoldItalic.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-ExtraBoldItalic.otf =====> PrefStyles (ID 17) ok       (16 <=31): ExtraBold Italic
+DEBUG: CartographCF-ExtraBoldItalic.otf Tweaking 1/1
+DEBUG: CartographCF-ExtraLight.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-ExtraLight.otf Options ['-c', 'Original/CartographCF-ExtraLight.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-ExtraLight.otf Naming mode 1
+DEBUG: CartographCF-ExtraLight.otf Monospace check: Panose is invalid ([0, 0, 3, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-ExtraLight.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-ExtraLight.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-ExtraLight.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-ExtraLight.otf Center x-height/cell/capitals 495/820/670
+DEBUG: CartographCF-ExtraLight.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-ExtraLight.otf Weight approximations: OS2/PS/Name: 200/200/200 (from 200/'Extra-Light'/'ExtraLight')
+ERROR: CartographCF-ExtraLight.otf ====-< Family (ID 1)      too long (33 > 31): CartographCF Nerd Font ExtraLight
+DEBUG: CartographCF-ExtraLight.otf =====> SubFamily (ID 2)   ok       ( 7 <=31): Regular
+DEBUG: CartographCF-ExtraLight.otf =====> Fullname (ID 4)    ok       (33 <=63): CartographCF Nerd Font ExtraLight
+DEBUG: CartographCF-ExtraLight.otf =====> PSN (ID 6)         ok       (25 <=63): CartographCFNF-ExtraLight
+DEBUG: CartographCF-ExtraLight.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-ExtraLight.otf =====> PrefStyles (ID 17) ok       (10 <=31): ExtraLight
+DEBUG: CartographCF-ExtraLight.otf Tweaking 1/1
+DEBUG: CartographCF-ExtraLightItalic.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-ExtraLightItalic.otf Options ['-c', 'Original/CartographCF-ExtraLightItalic.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-ExtraLightItalic.otf Naming mode 1
+DEBUG: CartographCF-ExtraLightItalic.otf Monospace check: Panose is invalid ([0, 0, 3, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-ExtraLightItalic.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-ExtraLightItalic.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-ExtraLightItalic.otf Font has negative right side bearing in extended glyphs
+DEBUG: CartographCF-ExtraLightItalic.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-ExtraLightItalic.otf Center x-height/cell/capitals 487/820/669
+DEBUG: CartographCF-ExtraLightItalic.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-ExtraLightItalic.otf Weight approximations: OS2/PS/Name: 200/200/200 (from 200/'Extra-Light'/'ExtraLight')
+ERROR: CartographCF-ExtraLightItalic.otf ====-< Family (ID 1)      too long (33 > 31): CartographCF Nerd Font ExtraLight
+DEBUG: CartographCF-ExtraLightItalic.otf =====> SubFamily (ID 2)   ok       ( 6 <=31): Italic
+DEBUG: CartographCF-ExtraLightItalic.otf =====> Fullname (ID 4)    ok       (40 <=63): CartographCF Nerd Font ExtraLight Italic
+DEBUG: CartographCF-ExtraLightItalic.otf =====> PSN (ID 6)         ok       (31 <=63): CartographCFNF-ExtraLightItalic
+DEBUG: CartographCF-ExtraLightItalic.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-ExtraLightItalic.otf =====> PrefStyles (ID 17) ok       (17 <=31): ExtraLight Italic
+DEBUG: CartographCF-ExtraLightItalic.otf Tweaking 1/1
+DEBUG: CartographCF-Heavy.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-Heavy.otf Options ['-c', 'Original/CartographCF-Heavy.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-Heavy.otf Naming mode 1
+DEBUG: CartographCF-Heavy.otf Monospace check: Panose is invalid ([0, 0, 10, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-Heavy.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-Heavy.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-Heavy.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-Heavy.otf Center x-height/cell/capitals 495/820/670
+DEBUG: CartographCF-Heavy.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-Heavy.otf Weight approximations: OS2/PS/Name: 900/900/900 (from 900/'Black'/'Heavy')
+DEBUG: CartographCF-Heavy.otf =====> Family (ID 1)      ok       (28 <=31): CartographCF Nerd Font Heavy
+DEBUG: CartographCF-Heavy.otf =====> SubFamily (ID 2)   ok       ( 7 <=31): Regular
+DEBUG: CartographCF-Heavy.otf =====> Fullname (ID 4)    ok       (28 <=63): CartographCF Nerd Font Heavy
+DEBUG: CartographCF-Heavy.otf =====> PSN (ID 6)         ok       (20 <=63): CartographCFNF-Heavy
+DEBUG: CartographCF-Heavy.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-Heavy.otf =====> PrefStyles (ID 17) ok       ( 5 <=31): Heavy
+DEBUG: CartographCF-Heavy.otf Tweaking 1/1
+DEBUG: CartographCF-HeavyItalic.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-HeavyItalic.otf Options ['-c', 'Original/CartographCF-HeavyItalic.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-HeavyItalic.otf Naming mode 1
+DEBUG: CartographCF-HeavyItalic.otf Monospace check: Panose is invalid ([0, 0, 10, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-HeavyItalic.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-HeavyItalic.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-HeavyItalic.otf Font has negative right side bearing in extended glyphs
+DEBUG: CartographCF-HeavyItalic.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-HeavyItalic.otf Center x-height/cell/capitals 487/820/670
+DEBUG: CartographCF-HeavyItalic.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-HeavyItalic.otf Weight approximations: OS2/PS/Name: 900/900/900 (from 900/'Black'/'Heavy')
+DEBUG: CartographCF-HeavyItalic.otf =====> Family (ID 1)      ok       (28 <=31): CartographCF Nerd Font Heavy
+DEBUG: CartographCF-HeavyItalic.otf =====> SubFamily (ID 2)   ok       ( 6 <=31): Italic
+DEBUG: CartographCF-HeavyItalic.otf =====> Fullname (ID 4)    ok       (35 <=63): CartographCF Nerd Font Heavy Italic
+DEBUG: CartographCF-HeavyItalic.otf =====> PSN (ID 6)         ok       (26 <=63): CartographCFNF-HeavyItalic
+DEBUG: CartographCF-HeavyItalic.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-HeavyItalic.otf =====> PrefStyles (ID 17) ok       (12 <=31): Heavy Italic
+DEBUG: CartographCF-HeavyItalic.otf Tweaking 1/1
+DEBUG: CartographCF-Light.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-Light.otf Options ['-c', 'Original/CartographCF-Light.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-Light.otf Naming mode 1
+DEBUG: CartographCF-Light.otf Monospace check: Panose is invalid ([0, 0, 4, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-Light.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-Light.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-Light.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-Light.otf Center x-height/cell/capitals 494/820/670
+DEBUG: CartographCF-Light.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-Light.otf Weight approximations: OS2/PS/Name: 300/300/300 (from 300/'Light'/'Light')
+DEBUG: CartographCF-Light.otf =====> Family (ID 1)      ok       (28 <=31): CartographCF Nerd Font Light
+DEBUG: CartographCF-Light.otf =====> SubFamily (ID 2)   ok       ( 7 <=31): Regular
+DEBUG: CartographCF-Light.otf =====> Fullname (ID 4)    ok       (28 <=63): CartographCF Nerd Font Light
+DEBUG: CartographCF-Light.otf =====> PSN (ID 6)         ok       (20 <=63): CartographCFNF-Light
+DEBUG: CartographCF-Light.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-Light.otf =====> PrefStyles (ID 17) ok       ( 5 <=31): Light
+DEBUG: CartographCF-Light.otf Tweaking 1/1
+DEBUG: CartographCF-LightItalic.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-LightItalic.otf Options ['-c', 'Original/CartographCF-LightItalic.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-LightItalic.otf Naming mode 1
+DEBUG: CartographCF-LightItalic.otf Monospace check: Panose is invalid ([0, 0, 4, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-LightItalic.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-LightItalic.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-LightItalic.otf Font has negative right side bearing in extended glyphs
+DEBUG: CartographCF-LightItalic.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-LightItalic.otf Center x-height/cell/capitals 487/820/669
+DEBUG: CartographCF-LightItalic.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-LightItalic.otf Weight approximations: OS2/PS/Name: 300/300/300 (from 300/'Light'/'Light')
+DEBUG: CartographCF-LightItalic.otf =====> Family (ID 1)      ok       (28 <=31): CartographCF Nerd Font Light
+DEBUG: CartographCF-LightItalic.otf =====> SubFamily (ID 2)   ok       ( 6 <=31): Italic
+DEBUG: CartographCF-LightItalic.otf =====> Fullname (ID 4)    ok       (35 <=63): CartographCF Nerd Font Light Italic
+DEBUG: CartographCF-LightItalic.otf =====> PSN (ID 6)         ok       (26 <=63): CartographCFNF-LightItalic
+DEBUG: CartographCF-LightItalic.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-LightItalic.otf =====> PrefStyles (ID 17) ok       (12 <=31): Light Italic
+DEBUG: CartographCF-LightItalic.otf Tweaking 1/1
+DEBUG: CartographCF-Regular.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-Regular.otf Options ['-c', 'Original/CartographCF-Regular.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-Regular.otf Naming mode 1
+DEBUG: CartographCF-Regular.otf Monospace check: Panose is invalid ([0, 0, 5, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-Regular.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-Regular.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-Regular.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-Regular.otf Center x-height/cell/capitals 494/820/670
+DEBUG: CartographCF-Regular.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-Regular.otf Weight approximations: OS2/PS/Name: 400/400/400 (from 400/'Book'/'Regular')
+DEBUG: CartographCF-Regular.otf =====> Family (ID 1)      ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-Regular.otf =====> SubFamily (ID 2)   ok       ( 7 <=31): Regular
+DEBUG: CartographCF-Regular.otf =====> Fullname (ID 4)    ok       (22 <=63): CartographCF Nerd Font
+DEBUG: CartographCF-Regular.otf =====> PSN (ID 6)         ok       (22 <=63): CartographCFNF-Regular
+DEBUG: CartographCF-Regular.otf Tweaking 1/1
+DEBUG: CartographCF-RegularItalic.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-RegularItalic.otf Options ['-c', 'Original/CartographCF-RegularItalic.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-RegularItalic.otf Naming mode 1
+DEBUG: CartographCF-RegularItalic.otf Monospace check: Panose is invalid ([0, 0, 5, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-RegularItalic.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-RegularItalic.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-RegularItalic.otf Font has negative right side bearing in extended glyphs
+DEBUG: CartographCF-RegularItalic.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-RegularItalic.otf Center x-height/cell/capitals 486/820/669
+DEBUG: CartographCF-RegularItalic.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-RegularItalic.otf Weight approximations: OS2/PS/Name: 400/400/400 (from 400/'Book'/'')
+DEBUG: CartographCF-RegularItalic.otf =====> Family (ID 1)      ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-RegularItalic.otf =====> SubFamily (ID 2)   ok       ( 6 <=31): Italic
+DEBUG: CartographCF-RegularItalic.otf =====> Fullname (ID 4)    ok       (29 <=63): CartographCF Nerd Font Italic
+DEBUG: CartographCF-RegularItalic.otf =====> PSN (ID 6)         ok       (21 <=63): CartographCFNF-Italic
+DEBUG: CartographCF-RegularItalic.otf Tweaking 1/1
+DEBUG: CartographCF-Thin.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-Thin.otf Options ['-c', 'Original/CartographCF-Thin.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-Thin.otf Naming mode 1
+DEBUG: CartographCF-Thin.otf Monospace check: Panose is invalid ([0, 0, 2, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-Thin.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-Thin.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-Thin.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-Thin.otf Center x-height/cell/capitals 494/820/670
+DEBUG: CartographCF-Thin.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-Thin.otf Weight approximations: OS2/PS/Name: 100/100/100 (from 100/'Thin'/'Thin')
+DEBUG: CartographCF-Thin.otf =====> Family (ID 1)      ok       (27 <=31): CartographCF Nerd Font Thin
+DEBUG: CartographCF-Thin.otf =====> SubFamily (ID 2)   ok       ( 7 <=31): Regular
+DEBUG: CartographCF-Thin.otf =====> Fullname (ID 4)    ok       (27 <=63): CartographCF Nerd Font Thin
+DEBUG: CartographCF-Thin.otf =====> PSN (ID 6)         ok       (19 <=63): CartographCFNF-Thin
+DEBUG: CartographCF-Thin.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-Thin.otf =====> PrefStyles (ID 17) ok       ( 4 <=31): Thin
+DEBUG: CartographCF-Thin.otf Tweaking 1/1
+DEBUG: CartographCF-ThinItalic.otf Patcher v3.4.0 (4.20.3) (ff 20201107)
+DEBUG: CartographCF-ThinItalic.otf Options ['-c', 'Original/CartographCF-ThinItalic.otf', '--debug', '1', '--outputdir', 'Nerd Font/']
+DEBUG: CartographCF-ThinItalic.otf Naming mode 1
+DEBUG: CartographCF-ThinItalic.otf Monospace check: Panose is invalid ([0, 0, 2, 9, 0, 0, 0, 0, 0, 0]); glyph-width-mono True
+INFO: CartographCF-ThinItalic.otf Setting Panose 'Family Kind' to 'Latin Text and Display' (was 'Any')
+DEBUG: CartographCF-ThinItalic.otf Extended glyphs wider bounding box than basic glyphs
+DEBUG: CartographCF-ThinItalic.otf Font has negative right side bearing in extended glyphs
+DEBUG: CartographCF-ThinItalic.otf Final font cell dimensions 1230 w x 2400 h
+DEBUG: CartographCF-ThinItalic.otf Center x-height/cell/capitals 487/820/669
+DEBUG: CartographCF-ThinItalic.otf 32/160 box drawing glyphs will be replaced
+DEBUG: CartographCF-ThinItalic.otf Weight approximations: OS2/PS/Name: 100/100/100 (from 100/'Thin'/'Thin')
+DEBUG: CartographCF-ThinItalic.otf =====> Family (ID 1)      ok       (27 <=31): CartographCF Nerd Font Thin
+DEBUG: CartographCF-ThinItalic.otf =====> SubFamily (ID 2)   ok       ( 6 <=31): Italic
+DEBUG: CartographCF-ThinItalic.otf =====> Fullname (ID 4)    ok       (34 <=63): CartographCF Nerd Font Thin Italic
+DEBUG: CartographCF-ThinItalic.otf =====> PSN (ID 6)         ok       (25 <=63): CartographCFNF-ThinItalic
+DEBUG: CartographCF-ThinItalic.otf =====> PrefFamily (ID 16) ok       (22 <=31): CartographCF Nerd Font
+DEBUG: CartographCF-ThinItalic.otf =====> PrefStyles (ID 17) ok       (11 <=31): Thin Italic
+DEBUG: CartographCF-ThinItalic.otf Tweaking 1/1
